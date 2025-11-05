@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Unit 1.2 — Beginner A1 English & Hungarian Exercises</title>
+  <style>
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;line-height:1.45;padding:20px;max-width:900px;margin:0 auto;background:#fbfbff;color:#111}
+    h1{font-size:1.6rem;margin-bottom:4px}
+    p.lead{color:#333;margin-top:0}
+    section{background:#fff;border-radius:10px;padding:14px;margin:12px 0;box-shadow:0 6px 18px rgba(20,20,60,0.06)}
+    .q{margin:8px 0}
+    label{display:block;margin:6px 0}
+    input[type=text]{padding:6px;border-radius:6px;border:1px solid #ccc;width:100%;box-sizing:border-box}
+    button{background:#2563eb;color:white;border:0;padding:8px 12px;border-radius:8px;cursor:pointer}
+    button.secondary{background:#374151}
+    .answers{margin-top:8px;padding:10px;border-radius:8px;background:#f3f4f6;display:none}
+    ul.inline{list-style:none;padding:0;margin:0;display:flex;gap:8px;flex-wrap:wrap}
+    ul.inline li{background:#eef2ff;padding:6px 8px;border-radius:6px}
+    .small{font-size:0.9rem;color:#444}
+  </style>
+</head>
+<body>
+  <h1>Unit 1.2 — English Grammar & Translation Exercises</h1>
+  <p class="lead">A1 level interactive grammar and Hungarian translation practice. Click <b>Show answers</b> to see solutions.</p>
+
+  <!-- Exercise 1 -->
+  <section id="ex1">
+    <h2>1. Match the words</h2>
+    <div class="small">Match each word with the correct meaning. Type the number of the meaning next to the word.</div>
+    <div class="q">
+      <label>photo: <input id="m1" type="text" placeholder="1-5"></label>
+      <label>student: <input id="m2" type="text"></label>
+      <label>country: <input id="m3" type="text"></label>
+      <label>teacher: <input id="m4" type="text"></label>
+      <label>name: <input id="m5" type="text"></label>
+    </div>
+    <div class="small">1 = a picture from a camera | 2 = someone who learns at school | 3 = an area with a government | 4 = a person who helps students learn | 5 = the word people use to talk about you</div>
+    <button class="secondary" onclick="toggle('ans1')">Show answers</button>
+    <div id="ans1" class="answers">1→1, 2→2, 3→3, 4→4, 5→5</div>
+  </section>
+
+  <!-- Exercise 2 -->
+  <section>
+    <h2>2. Complete the sentences (verbs)</h2>
+    <div class="small">Use: listen, look, read, say, write</div>
+    <ol>
+      <li>Please <input id="v1" type="text"> to your teacher.</li>
+      <li><input id="v2" type="text"> your name on the paper.</li>
+      <li><input id="v3" type="text"> the text on page 3.</li>
+      <li><input id="v4" type="text"> “Good morning” to your partner.</li>
+      <li><input id="v5" type="text"> at the photo.</li>
+    </ol>
+    <button class="secondary" onclick="toggle('ans2')">Show answers</button>
+    <div id="ans2" class="answers">listen, write, read, say, look</div>
+  </section>
+
+  <!-- Exercise 3 -->
+  <section>
+    <h2>3. Multiple choice</h2>
+    <div class="q">1. My teacher is very <select id="c1"><option></option><option>late</option><option>nice</option><option>sorry</option></select></div>
+    <div class="q">2. I’m <select id="c2"><option></option><option>early</option><option>open</option><option>late</option></select> for school.</div>
+    <div class="q">3. I have a <select id="c3"><option></option><option>nationality</option><option>language</option><option>partner</option></select> from my country.</div>
+    <div class="q">4. Let’s work <select id="c4"><option></option><option>in pairs</option><option>in phones</option><option>in tables</option></select>.</div>
+    <div class="q">5. I don’t <select id="c5"><option></option><option>understand</option><option>look</option><option>open</option></select> this word.</div>
+    <button class="secondary" onclick="toggle('ans3')">Show answers</button>
+    <div id="ans3" class="answers">nice, late, nationality, in pairs, understand</div>
+  </section>
+
+  <!-- Exercise 4 -->
+  <section>
+    <h2>4. To be — am / is / are</h2>
+    <ol>
+      <li>I <input type="text"> a student.</li>
+      <li>My teacher <input type="text"> very friendly.</li>
+      <li>We <input type="text"> from Hungary.</li>
+      <li>She <input type="text"> Italian.</li>
+      <li>They <input type="text"> in the classroom.</li>
+    </ol>
+    <button class="secondary" onclick="toggle('ans4')">Show answers</button>
+    <div id="ans4" class="answers">am, is, are, is, are</div>
+  </section>
+
+  <!-- Exercise 5 -->
+  <section>
+    <h2>5. Greetings</h2>
+    <p>Fill in the missing word.</p>
+    <ul>
+      <li><input type="text" size="5"> morning!</li>
+      <li><input type="text" size="5"> afternoon!</li>
+      <li><input type="text" size="5"> evening!</li>
+      <li><input type="text" size="5"> night!</li>
+      <li><input type="text" size="5"> you later!</li>
+    </ul>
+    <button class="secondary" onclick="toggle('ans5')">Show answers</button>
+    <div id="ans5" class="answers">Good morning, Good afternoon, Good evening, Good night, See you later</div>
+  </section>
+
+  <!-- Exercise 6 -->
+  <section>
+    <h2>6. Rearrange the words</h2>
+    <ul>
+      <li>name / your / what’s → <input type="text"></li>
+      <li>am / student / I / a → <input type="text"></li>
+      <li>teacher / my / is / Anna → <input type="text"></li>
+      <li>open / books / your / please → <input type="text"></li>
+      <li>you / later / see → <input type="text"></li>
+    </ul>
+    <button class="secondary" onclick="toggle('ans6')">Show answers</button>
+    <div id="ans6" class="answers">What’s your name? | I am a student. | My teacher is Anna. | Please open your books. | See you later.</div>
+  </section>
+
+  <!-- Hungarian translation -->
+  <section>
+    <h2>7. Hungarian Translation Practice</h2>
+    <p>Translate these Hungarian sentences into English.</p>
+    <ol>
+      <li>Mi a neved? → <input type="text"></li>
+      <li>Én magyar diák vagyok. → <input type="text"></li>
+      <li>A tanárom nagyon kedves. → <input type="text"></li>
+      <li>Nyisd ki a könyvet! → <input type="text"></li>
+      <li>Viszlát később! → <input type="text"></li>
+    </ol>
+    <button class="secondary" onclick="toggle('ans7')">Show answers</button>
+    <div id="ans7" class="answers">What’s your name? · I am a Hungarian student. · My teacher is very nice. · Open the book! · See you later!</div>
+  </section>
+
+  <section>
+    <h2>8. Vocabulary – translate English to Hungarian</h2>
+    <p>Write the Hungarian translation.</p>
+    <ul>
+      <li>country → <input type="text"></li>
+      <li>student → <input type="text"></li>
+      <li>teacher → <input type="text"></li>
+      <li>photo → <input type="text"></li>
+      <li>language → <input type="text"></li>
+    </ul>
+    <button class="secondary" onclick="toggle('ans8')">Show answers</button>
+    <div id="ans8" class="answers">ország, diák, tanár, fénykép, nyelv</div>
+  </section>
+
+  <script>
+    function toggle(id){
+      const e=document.getElementById(id);
+      if(e) e.style.display = e.style.display==='block'?'none':'block';
+    }
+  </script>
+</body>
+</html>
